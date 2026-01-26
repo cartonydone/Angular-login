@@ -85,7 +85,7 @@ See the `LICENSE` file for details.
 
 ---
 
-## <br/> © *by Walid BOUSSOU* 🇲🇦 😄 <br/>
+## <br/> © *by Priyanshu Singh* 🇲🇦 😄 <br/>
 
 </div>
 
